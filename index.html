@@ -36,6 +36,17 @@ a.pac .in{padding:16px 18px;flex:1}
 .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;background:var(--ouro);color:var(--navy-dd);border-radius:20px;padding:2px 9px;margin-bottom:6px}
 footer{margin-top:34px;text-align:center;font-size:13px;color:rgba(255,255,255,.6)}
 footer a{color:#fff}
+details.grp{display:block;padding:0;overflow:hidden;margin-bottom:10px;border:1px solid var(--linha);border-radius:14px;background:rgba(255,255,255,.07);font-size:17px;font-weight:600}
+details.grp summary small{display:block;font-weight:400;font-size:14px;color:rgba(255,255,255,.72);margin-top:2px}
+details.grp summary .seta{font-size:20px;opacity:.7}
+details.grp summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px}
+details.grp summary::-webkit-details-marker{display:none}
+details.grp[open] summary .seta{transform:rotate(180deg)}
+details.grp summary .seta{transition:transform .2s}
+.sub{padding:0 10px 10px}
+a.s{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 12px;margin-top:6px;border-radius:10px;background:rgba(255,255,255,.08);color:#fff;text-decoration:none;font-weight:600;font-size:16px}
+a.s small{display:block;font-weight:400;font-size:13px;color:rgba(255,255,255,.72);margin-top:2px}
+a.s:hover{background:rgba(255,255,255,.16)}
 @media(prefers-reduced-motion:no-preference){
   .b{opacity:0;transform:translateY(14px);animation:ent .5s ease forwards}
   @keyframes ent{to{opacity:1;transform:none}}
@@ -50,55 +61,22 @@ footer a{color:#fff}
     <p>Sete anos morando em Istambul, agora levando você.</p>
   </header>
 
+  <details class="b grp" open>
+    <summary><span>Pacotes<small>Escolha o seu roteiro</small></span><span class="seta">&darr;</span></summary>
+    <div class="sub">
+      <a class="s" href="https://descubra-a-turquia.vercel.app" target="_blank" rel="noopener"><span>Descubra a Turquia<small>8 dias: Istambul, Ancara, Capadócia, Pamukkale e Éfeso</small></span><span class="seta">&rarr;</span></a>
+      <a class="s" href="https://vaicomcarol.com.br/products/turquia-magica" target="_blank" rel="noopener"><span>Turquia Mágica<small>Istambul, Capadócia, Pamukkale, Éfeso e Kuşadası ou Esmirna</small></span><span class="seta">&rarr;</span></a>
+      <a class="s" href="https://vaicomcarol.com.br/products/essencias-da-turquia" target="_blank" rel="noopener"><span>Essências da Turquia<small>Inclui Troia</small></span><span class="seta">&rarr;</span></a>
+      <a class="s" href="https://vaicomcarol.com.br/products/capadocia-magica-i" target="_blank" rel="noopener"><span>Capadócia Mágica<small>Istambul e Capadócia, com opção de balão</small></span><span class="seta">&rarr;</span></a>
+    </div>
+  </details>
+
+  <a class="b" href="https://www.vaicomcarol.site" target="_blank" rel="noopener">
+    <span>Videobook e e-book<small>O guia completo de Istambul</small></span><span class="seta">&rarr;</span>
+  </a>
+
   <a class="b dest" id="wa" href="#" target="_blank" rel="noopener">
     <span>Falar com a especialista<small>Atendimento direto no WhatsApp</small></span><span class="seta">&rarr;</span>
-  </a>
-
-  <h2>Pacotes em grupo</h2>
-  <a class="b" href="https://vaicomcarol.com.br/products/descubra-a-turquia-i" target="_blank" rel="noopener">
-    <span>Descubra a Turquia<small>8 dias: Istambul, Capadócia, Pamukkale e Éfeso</small></span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://vaicomcarol.com.br/products/turquia-magica" target="_blank" rel="noopener">
-    <span>Turquia Mágica<small>Istambul, Capadócia, Pamukkale, Éfeso e Kuşadası ou Esmirna</small></span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://vaicomcarol.com.br/products/essencias-da-turquia" target="_blank" rel="noopener">
-    <span>Essências da Turquia<small>Inclui Troia</small></span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://vaicomcarol.com.br/products/capadocia-magica-i" target="_blank" rel="noopener">
-    <span>Capadócia Mágica<small>Istambul e Capadócia, com opção de balão</small></span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://vaicomcarol.com.br/collections/pacotes" target="_blank" rel="noopener">
-    <span>Ver todos os pacotes</span><span class="seta">&rarr;</span>
-  </a>
-
-  <h2>Roteiro sob medida</h2>
-  <a class="b" id="wa2" href="#" target="_blank" rel="noopener">
-    <span>Quero uma viagem privativa<small>Roteiro montado do seu jeito, com guia em português</small></span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://vaicomcarol.com.br/collections/passeios" target="_blank" rel="noopener">
-    <span>Passeios e balão na Capadócia</span><span class="seta">&rarr;</span>
-  </a>
-
-  <h2>E-books e guias digitais</h2>
-  <a class="b" href="https://www.vaicomcarol.site" target="_blank" rel="noopener">
-    <span>Guia completo de Istambul<small>10 módulos para planejar a sua primeira vez</small></span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://hotmart.com/pt-br/marketplace/produtos/istambul-facil/L103620573T" target="_blank" rel="noopener">
-    <span>Istambul Fácil</span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://hotmart.com/pt-br/marketplace/produtos/istambul-melhores-roteiros/P107391275B" target="_blank" rel="noopener">
-    <span>Istambul: Melhores Roteiros</span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://hotmart.com/pt-br/marketplace/produtos/istambul_guia-de-restaurantes/K108007329X" target="_blank" rel="noopener">
-    <span>Istambul: Guia de Restaurantes</span><span class="seta">&rarr;</span>
-  </a>
-  <a class="b" href="https://hotmart.com/pt-br/marketplace/produtos/o-que-comer-na-turquia/C106861043K" target="_blank" rel="noopener">
-    <span>O que comer na Turquia?</span><span class="seta">&rarr;</span>
-  </a>
-
-  <h2>Conheça mais</h2>
-  <a class="b" href="https://vaicomcarol.com.br" target="_blank" rel="noopener">
-    <span>Site Vai com Carol</span><span class="seta">&rarr;</span>
   </a>
 
   <footer>
@@ -110,7 +88,6 @@ footer a{color:#fff}
 const WA="491709018040";
 const wa=(t)=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
 document.getElementById("wa").href=wa("Olá, Carol! Vim pelo seu Instagram e gostaria de falar com a especialista sobre a minha viagem para a Turquia.");
-document.getElementById("wa2").href=wa("Olá, Carol! Vim pelo seu Instagram e gostaria de uma viagem privativa sob medida para a Turquia.");
 document.querySelectorAll(".b").forEach((e,i)=>e.style.animationDelay=(i*45)+"ms");
 </script>
 </body>
